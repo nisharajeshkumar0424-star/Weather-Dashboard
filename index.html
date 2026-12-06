@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <div>
+        <p class="eyebrow">LIVE WEATHER</p>
+        <h1>Weather Dashboard</h1>
+        <p class="subtitle">Find the weather anywhere in the world.</p>
+      </div>
+      <div class="header-icon" aria-hidden="true">🌤️</div>
+    </header>
+
+    <form id="searchForm" class="search-form">
+      <label class="sr-only" for="cityInput">Enter city name</label>
+      <input
+  id="cityInput"
+  type="search"
+  placeholder="Search a city, e.g. Chennai"
+  autocomplete="off"
+>
+      <button id="searchButton" type="submit">Search</button>
+    </form>
+
+    <p id="status" class="status" role="status" aria-live="polite">
+      Search for a city to see its weather.
+    </p>
+
+    <section id="weatherContent" class="weather-content" hidden>
+      <article id="currentCard" class="current-card"></article>
+
+      <section class="forecast-section">
+        <div class="section-heading">
+          <h2>5-Day Forecast</h2>
+          <p>Daily conditions</p>
+        </div>
+        <div id="forecast" class="forecast-grid"></div>
+      </section>
+    </section>
+
+    <footer>
+      Weather data provided by Open-Meteo
+    </footer>
+  </main>
+</body>
+</html>
